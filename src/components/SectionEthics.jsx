@@ -39,22 +39,17 @@ export default function SectionEthics() {
       <p className="drop-cap" style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
         There is a tension that runs through every conversation about accounting regulation. On one
         side, businesses — particularly fast-moving ones — often experience compliance as a burden.
-        Reporting requirements take time. Audits are costly. Regulatory change demands staff training,
-        system upgrades, and sometimes expensive restructuring of how information is recorded.
+        Reporting requirements take time. Audits are costly.Changes in regulations mean that there is a need to train employees, upgrade systems, and at times invest in restructuring the way data is stored.
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        On the other side, history makes a compelling case for robust oversight. The collapses of
-        Enron in 2001 and Carillion in 2018 both revealed what happens when financial reporting
-        becomes detached from reality. In both cases, creative accounting obscured the true state of
-        the business from investors, creditors, and employees — with catastrophic consequences
-        (Coffee, 2019; House of Commons, 2018).
+        On the other hand, history clearly illustrates the need for proper regulation. Both the fall of Enron in 2001 and Carillion in 2018 highlight what can happen when accounting is no longer realistic. In both cases, creative accounting was used to cover up what was really happening inside the companies, causing a disaster (Coffee, 2019; House of Commons, 2018).
       </p>
 
       {/* Ethics Image */}
       <div style={{ marginTop: 32, marginBottom: 32 }}>
-        <img 
-          src="/ethics.png" 
+        <img
+          src="/ethics.png"
           alt="Abstract architectural balance representing ethics and structure"
           style={{
             width: '100%',
@@ -95,15 +90,11 @@ export default function SectionEthics() {
         The International Financial Reporting Standards (IFRS) and UK Generally Accepted Accounting
         Practice (UK GAAP) exist precisely to create a common financial language — one that allows a
         business in Birmingham to be assessed by an investor in Boston using consistent principles.
-        Without that consistency, capital markets would function far less efficiently.
+        In its absence, the functioning of capital markets would be severely hampered.
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        What matters, then, is not whether regulation exists but whether it is well-designed and
-        proportionately applied. The Financial Reporting Council (FRC) in the UK has continued to
-        reform audit and reporting standards following high-profile corporate failures, signalling
-        that the relationship between accounting and regulation is an evolving one rather than a
-        fixed constraint (FRC, 2022).
+        Instead, what counts is how effective such regulations are. In the United Kingdom, the Financial Reporting Council (FRC) has maintained its efforts to update auditing and reporting regulations as the result of major accounting scandals, implying that the link between accounting and regulation is dynamic, not static (FRC, 2022).
       </p>
 
       <PullQuote

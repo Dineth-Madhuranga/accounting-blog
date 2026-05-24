@@ -81,20 +81,11 @@ export default function SectionDecisions() {
     <SectionWrapper id="decisions" tag="03 — Accounting & Decision Making" title="The Function That Turns Data Into Direction">
 
       <p className="drop-cap" style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        If there is one place where accounting earns its keep most visibly, it is in supporting
-        decisions. Whether a business is deciding whether to launch a new product line, close a
-        factory, acquire a competitor, or simply set next year's budget, accounting information
-        sits at the centre of the conversation.
+        Of all areas in which accounting plays its crucial role, perhaps it can be seen best in assisting with decision making. In case a company needs to make up its mind regarding launching a new range of products, shutting down its manufacturing plant, merging with another company or simply developing its budget for the next year, accounting comes right into play.
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        CIMA (2019) identifies several key management accounting techniques that translate raw
-        financial data into decision-useful insights. Among the most widely used are
-        cost-volume-profit analysis (which tells managers at what level of output a product becomes
-        profitable), variance analysis (which compares actual results to budgeted figures and
-        prompts investigation when they diverge), and investment appraisal techniques such as Net
-        Present Value (NPV) and Internal Rate of Return (IRR), which bring rigour to capital
-        allocation decisions.
+        According to CIMA (2019), there are quite a number of techniques employed by management accounting that transform basic accounting data into information useful for making decisions. The most popular ones include cost-volume-profit analysis (providing information about breakeven point), variance analysis (comparing actual results with budget and requiring investigation in case of discrepancies) and investment appraisal (using NPV and IRR).
       </p>
 
       {/* Responsive table wrapper */}

@@ -23,17 +23,11 @@ export default function SectionPurpose() {
 
       <p className="drop-cap" style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
         Ask most people what accounting is and they will say — somewhat wearily — "the numbers." But
-        that answer undersells what accounting genuinely does inside a complex organisation. At its
-        heart, accounting is the systematic process of recording, classifying, and communicating
-        financial information so that those who need to make decisions can do so with clarity rather
-        than guesswork.
+        that answer undersells what accounting genuinely does inside a complex organisation.Accounting is best described as a systematized way of capturing, organizing, and conveying financial data to make decision-making straightforward and clear rather than guessing what should be done.
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        Drury (2018) draws an important distinction here: financial accounting looks outward,
-        producing reports for shareholders, regulators and creditors, while management accounting
-        looks inward, helping managers plan costs, budgets and performance targets. Both serve
-        different audiences, but together they give an organisation its full financial picture.
+        The key difference between financial accounting and management accounting is identified by Drury (2018). The former focuses on reporting to outside parties such as stockholders, regulatory bodies, and lenders; whereas the latter focuses on managers and assisting them with cost planning, budgeting, and objectives setting.
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>

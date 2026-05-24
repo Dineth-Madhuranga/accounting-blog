@@ -4,9 +4,9 @@ import PullQuote from './PullQuote'
 
 const nodes = [
   { emoji: '📈', title: 'Investors & Shareholders', desc: 'Profitability, returns, risk exposure, dividend capacity', color: '#b5541e' },
-  { emoji: '🏦', title: 'Lenders & Creditors',     desc: 'Solvency, liquidity ratios, covenant compliance, cash flow', color: '#2c5f4a' },
+  { emoji: '🏦', title: 'Lenders & Creditors', desc: 'Solvency, liquidity ratios, covenant compliance, cash flow', color: '#2c5f4a' },
   { emoji: '🏛️', title: 'Regulators & Government', desc: 'Tax compliance, statutory reporting, sector-specific disclosures', color: '#2d5a8e' },
-  { emoji: '👥', title: 'Employees & Society',     desc: 'Job security, pay equity, environmental and social impact', color: '#6b6b63' },
+  { emoji: '👥', title: 'Employees & Society', desc: 'Job security, pay equity, environmental and social impact', color: '#6b6b63' },
 ]
 
 export default function SectionStakeholders() {
@@ -21,11 +21,7 @@ export default function SectionStakeholders() {
       </p>
 
       <p style={{ color: 'var(--ink2)', marginBottom: 16, maxWidth: 680 }}>
-        But this view is increasingly challenged. Freeman's (1984) stakeholder theory argues that
-        businesses have responsibilities not only to shareholders but to all groups who affect or
-        are affected by the organisation's activities. Under this lens, accounting becomes a much
-        broader communication exercise — one that addresses employees, suppliers, lenders,
-        regulators, communities, and future generations as well as investors.
+        But this view is increasingly challenged. The theory of stakeholders as postulated by Freeman (1984) suggests that apart from the stockholders, there are other individuals whose interests the organization is obliged to satisfy. From this point of view, accounting becomes more than an information sharing exercise between the organization and its financiers but an inclusive practice of interaction with all stakeholders.
       </p>
 
       {/* Stakeholder diagram */}
@@ -73,8 +69,8 @@ export default function SectionStakeholders() {
 
       {/* Stakeholders Image */}
       <div style={{ margin: '48px 0' }}>
-        <img 
-          src="/stakeholders.png" 
+        <img
+          src="/stakeholders.png"
           alt="Diverse professionals in a modern boardroom discussing strategy"
           style={{
             width: '100%',
